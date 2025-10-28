@@ -1,0 +1,15 @@
+string var1 = "";
+
+Console.Write("Ingrese la cantidad de valores: ");
+var1 = Console.ReadLine();
+
+int[] variables = new int[int.Parse(var1)];
+
+for(int i = 0; i < variables.Length; i++)
+{
+    Console.WriteLine("Ingrese la variable {0}:", i);
+    int numeros = int.Parse(var1);
+    numeros = Console.ReadLine().Length;
+
+    
+}
